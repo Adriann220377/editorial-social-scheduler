@@ -14,13 +14,6 @@ Key Engineering Features
 • Persistent Browser Automation (Playwright): Uses a local persistent Chromium context so authentication cookies stay local, interacting directly with X's calendar grid and time-slot UI.
 • Human-in-the-Loop Safety Gate: Displays a full terminal preview of every post and its scheduled EET/IST timestamp, requiring explicit confirmation before queuing.
 
-Project Structure
-
-├── schedule_x.py       # Core parser, timezone scheduler, and Playwright automation
-├── sample_pack.txt     # Anonymized sample input for testing
-├── requirements.txt    # Python dependencies
-└── .gitignore          # Excludes live editorial packs and local browser session data
-
 Quick Start (Demo Mode)
 
 1. Install dependencies:bash
