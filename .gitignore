@@ -1,0 +1,5 @@
+# Never upload real news packs or logged-in browser cookies
+tonight.txt
+x_browser_profile/
+__pycache__/
+*.pyc
