@@ -16,8 +16,10 @@ Key Engineering Features
 
 Project Structure
 
-Show Code
-Download diagram SVG
+├── schedule_x.py       # Core parser, timezone scheduler, and Playwright automation
+├── sample_pack.txt     # Anonymized sample input for testing
+├── requirements.txt    # Python dependencies
+└── .gitignore          # Excludes live editorial packs and local browser session data
 
 Quick Start (Demo Mode)
 
